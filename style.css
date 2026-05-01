@@ -1,0 +1,39 @@
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #0f172a;
+color: white;
+text-align: center;
+}
+
+.container {
+padding: 20px;
+}
+
+h1 {
+color: #22c55e;
+}
+
+.subtitle {
+color: #94a3b8;
+}
+
+.video-box {
+position: relative;
+width: 640px;
+margin: auto;
+}
+
+.input_video {
+display: none;
+}
+
+.output_canvas {
+width: 100%;
+border-radius: 10px;
+}
+
+.gesture-box {
+margin-top: 20px;
+font-size: 24px;
+}
